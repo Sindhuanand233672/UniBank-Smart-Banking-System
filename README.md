@@ -1,12 +1,11 @@
 # UniBank
 
-A full-stack digital banking demo built with **React** and **Flask**.
-No real money is moved.
+A full-stack digital banking demo built with **React** and **Flask**. No real money is moved.
 
 **Live demo:** _add your link here_
+
 **Demo login:** `demo@unibank.com` / `Demo@123`
 
-![Dashboard](screenshots/dashboard.png)
 
 ## Features
 
