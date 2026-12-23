@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: unibank-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: key72a9412e60994124cd9338abe8c6788016eb2a857a80778dc6d8be0ad3401212
+        generateValue: true
+      - key: FRONTEND_ORIGINS
+        value: https://sindhuanand233672.github.io
