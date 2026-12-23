@@ -6,8 +6,6 @@ A full-stack digital banking demo built with **React** and **Flask**. No real mo
 
 **Demo login:** `demo@unibank.com` / `Demo@123`
 
-_The first load may take about a minute, because the free server wakes up._
-
 ## Features
 
 - Sign in with JWT tokens (30-minute expiry), account lockout after 5 wrong passwords
